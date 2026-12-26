@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b0718">
+<title>शुभ विवाह | सौरभ ♥ मानसी</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap');
+:root{--wine:#4b0718;--wine2:#70152b;--gold:#d8ad55;--gold2:#f5df9b;--cream:#fff8e9;--saffron:#e99b22;--ink:#4a1c20}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#31040f;color:var(--cream);font-family:'Hind Vadodara',sans-serif}
+button,a{font:inherit}
+a{color:inherit}
+.page{max-width:760px;margin:auto;overflow:hidden;background:linear-gradient(180deg,#4b0718,#681328 48%,#3b0715);box-shadow:0 0 60px #170008}
+.topline{text-align:center;padding:13px 10px 12px;color:#f8df9e;font-family:'Tiro Devanagari Marathi',serif;font-size:clamp(12px,3vw,16px);line-height:1.8;border-bottom:1px solid #c99a4b;background:#350511}
+.hero{min-height:92svh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:34px 20px 60px;isolation:isolate;background:radial-gradient(ellipse at center,#8b2636 0,#5b0c20 52%,#350511 100%)}
+.hero:before,.hero:after{content:"";position:absolute;inset:14px;border:1px solid #d5ac61;pointer-events:none}
+.hero:after{inset:21px;border:1px solid #9c6c36}
+.arch{position:absolute;inset:26px 8% 0;border:2px solid #d9b76c;border-bottom:0;border-radius:48% 48% 0 0/23% 23% 0 0;opacity:.55;pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:540px}
+.ganesh{font-size:clamp(58px,15vw,92px);color:var(--gold2);text-shadow:0 3px 18px #e5a53c66;margin-bottom:6px}
+.mantra{color:#f8df9e;font-family:'Tiro Devanagari Marathi',serif;font-size:16px;letter-spacing:1px}
+.hero h1{font-family:'Tiro Devanagari Marathi',serif;font-size:clamp(39px,10vw,66px);line-height:1.2;color:#ffe5a6;text-shadow:0 3px 0 #7e411e,0 7px 25px #1b0008;margin:18px 0 12px}
+.hero .names{font-family:'Tiro Devanagari Marathi',serif;font-size:clamp(25px,7vw,39px);color:#fff5dc;margin:16px 0 7px}
+.hero .date{font-size:17px;color:#f3dca8;letter-spacing:1px}
+.open-btn{margin-top:30px;border:1px solid #f4d88f;border-radius:999px;padding:13px 23px;background:linear-gradient(135deg,#f5d98e,#b77a29);color:#4a0a18;font-weight:700;box-shadow:0 6px 22px #16000866;cursor:pointer}
+.open-btn:active{transform:scale(.98)}
+.hanging{position:absolute;top:0;left:0;right:0;height:38px;display:flex;justify-content:space-around;overflow:hidden;pointer-events:none}
+.hanging span{font-size:25px;filter:drop-shadow(0 2px 2px #21000a)}
+.petal{position:fixed;top:-20px;z-index:10;pointer-events:none;animation:fall linear forwards;color:#f1ad28;text-shadow:0 1px 3px #5a1020}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(720deg);opacity:.15}}
+.section{padding:52px 20px;position:relative;text-align:center}
+.section:nth-of-type(even){background:#fff6e5;color:var(--ink)}
+.section-title{font-family:'Tiro Devanagari Marathi',serif;color:var(--gold2);font-size:clamp(27px,7vw,37px);margin:0 0 8px}
+.light .section-title{color:#79152b}
+.subtitle{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#d9b76c;margin:0 0 25px}
+.light .subtitle{color:#9c6c36}
+.ornament{color:var(--gold);font-size:22px;letter-spacing:8px;margin:12px 0}
+.couple-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:620px;margin:25px auto 0}
+.person{padding:17px 12px;border:1px solid #d3aa61;border-radius:140px 140px 18px 18px;background:linear-gradient(180deg,#7c2034,#4b0718);box-shadow:inset 0 0 0 5px #ffffff0b,0 8px 24px #20000830}
+.portrait{width:112px;height:112px;margin:0 auto 14px;border:2px solid #e7c77c;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f5df9b,#9c572b);color:#5b1020;font-size:48px;box-shadow:0 0 0 5px #ffffff12}
+.person h3{font-family:'Tiro Devanagari Marathi',serif;color:#ffe4a4;font-size:23px;margin:6px 0}
+.person p{font-size:13px;line-height:1.65;color:#f8e8cf;margin:5px 0}
+.parent-label{color:#e8c77d!important;font-weight:600}
+.event-card{max-width:590px;margin:20px auto 0;padding:28px 20px;border:1px solid #d4ad62;outline:1px solid #d4ad6255;outline-offset:6px;background:linear-gradient(145deg,#fff8e9,#f5e2b8);color:#55202a;position:relative}
+.event-card:before,.event-card:after{content:"✥";position:absolute;color:#b8873c;font-size:23px;top:8px}.event-card:before{left:10px}.event-card:after{right:10px}
+.event-icon{font-size:42px;margin:3px 0 5px}
+.event-card h3{font-family:'Tiro Devanagari Marathi',serif;font-size:30px;color:#78162b;margin:5px}
+.event-card .when{font-weight:700;color:#8d4e16;font-size:18px;margin:12px 0}
+.event-card p{line-height:1.7;margin:8px 0}
+.pill{display:inline-block;margin-top:12px;padding:8px 15px;border-radius:30px;background:#f4dfae;color:#6a3518;border:1px solid #d1a14b;font-size:13px}
+.wedding-card{background:linear-gradient(145deg,#681126,#390511);color:#fff3d5;box-shadow:inset 0 0 0 5px #d5ad6220}
+.wedding-card h3{color:#ffe2a0}.wedding-card .when{color:#f7d78d}.wedding-card p{color:#ffefd5}.wedding-card .pill{background:#d7ad5e;color:#48101d}
+.map-card{max-width:590px;margin:20px auto 0;padding:25px;border:1px solid #d6b66f;background:#fff8e9;color:#51202a;border-radius:18px}
+.map-pin{font-size:42px}.map-card h3{font-family:'Tiro Devanagari Marathi',serif;font-size:24px;margin:8px}
+.map-card p{line-height:1.7}
+.map-btn{display:inline-block;text-decoration:none;background:#76162d;color:#ffe9b5;padding:12px 22px;border-radius:30px;margin-top:10px;border:1px solid #d9b76c}
+.memory{background:linear-gradient(180deg,#fff8e9,#f2dfbd);color:#53222a}
+.memory .section-title{color:#79152b}
+.memory-list{max-width:500px;margin:22px auto 0;padding:20px;border-top:1px solid #bd9451;border-bottom:1px solid #bd9451}
+.memory-list p{font-family:'Tiro Devanagari Marathi',serif;font-size:20px;margin:12px 0}
+.memory-symbol{font-size:34px;color:#b58a47}
+.invite-card{max-width:590px;margin:22px auto 0;padding:25px 18px;border:1px solid #d5ae65;background:linear-gradient(145deg,#fff8e9,#f4e3c3);color:#55202a;border-radius:18px}
+.invite-card h3{font-family:'Tiro Devanagari Marathi',serif;color:#78162b;font-size:24px;margin:0 0 14px}
+.inviter{padding:8px 0;border-bottom:1px dashed #c7a66c;line-height:1.5}
+.inviter:last-child{border:0}
+.inviter small{display:block;color:#91622f}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px auto}
+.action-btn{border:1px solid #d7b36d;background:#75152b;color:#ffe9b5;padding:11px 17px;border-radius:30px;cursor:pointer;text-decoration:none}
+.action-btn.secondary{background:#e9d4a7;color:#5a1b27}
+#blessing{min-height:26px;color:#f5d78d;font-family:'Tiro Devanagari Marathi',serif;font-size:18px}
+.footer{padding:28px 15px;text-align:center;background:#2d0410;color:#e9cc8d;font-family:'Tiro Devanagari Marathi',serif}
+.music{position:fixed;right:14px;bottom:14px;z-index:20;border:1px solid #f2d48c;background:#4b0718;color:#ffe8ae;border-radius:50px;padding:11px 15px;box-shadow:0 4px 18px #16000866;cursor:pointer;font-size:13px}
+.note{font-size:12px;opacity:.8}
+@media(max-width:380px){.couple-grid{gap:8px}.person{padding:14px 7px}.portrait{width:90px;height:90px}.person p{font-size:12px}.section{padding:42px 15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.petal{display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topline">|| श्री. गणेशाय नमः || &nbsp; || श्री. कुलस्वामिनी प्रसन्न ||<br>|| श्री. एकलेशाई प्रसन्न ||</div>
+  <header class="hero" id="home">
+    <div class="hanging" aria-hidden="true"><span>🌼</span><span>🌼</span><span>🌼</span><span>🌼</span><span>🌼</span><span>🌼</span><span>🌼</span></div>
+    <div class="arch"></div>
+    <div class="hero-content">
+      <div class="ganesh" aria-label="श्री गणेश">ॐ</div>
+      <div class="mantra">॥ श्री गणेशाय नमः ॥</div>
+      <div class="ornament">❧ ✥ ❧</div>
+      <h1>॥ शुभ विवाह ॥</h1>
+      <div class="names">चि. सौरभ <span style="color:#e8bf6d">♥</span> चि. सौ. का. मानसी</div>
+      <div class="date">२८ फेब्रुवारी २०२७ · रविवार</div>
+      <button class="open-btn" onclick="document.getElementById('couple').scrollIntoView({behavior:'smooth'}); startPetals();">
+        🎶 आमंत्रण पाहण्यासाठी स्पर्श करा
+      </button>
+      <p class="note" style="color:#f4dca7;margin-top:12px">Tap to open royal invitation</p>
+    </div>
+  </header>
+
+  <section class="section" id="couple">
+    <h2 class="section-title">वधू-वर परिचय</h2><p class="subtitle">The Wedding Couple</p>
+    <div class="ornament">✥ ❧ ✥</div>
+    <div class="couple-grid">
+      <article class="person">
+        <div class="portrait">वर</div>
+        <h3>चि. सौरभ</h3>
+        <p class="parent-label">सुपुत्र</p>
+        <p>श्रीमती. सुषमा आणि<br>कै. राजेश भिवाजी पवार</p>
+        <p>मु. पो. टोकावडे,<br>ता. मुरबाड, जि. ठाणे</p>
+      </article>
+      <article class="person">
+        <div class="portrait">वधू</div>
+        <h3>चि. सौ. का. मानसी</h3>
+        <p class="parent-label">द्वितीय कन्या</p>
+        <p>श्री. लक्ष्मण मधुकर दळवी</p>
+        <p>मु. बुरसुंगे, पो. शिरोशी,<br>ता. मुरबाड, जि. ठाणे</p>
+      </article>
+    </div>
+    <div class="ornament">❧ मंगल परिणय ❧</div>
+  </section>
+
+  <section class="section light" id="haldi">
+    <h2 class="section-title">हळदी समारंभ</h2><p class="subtitle">Haldi Ceremony</p>
+    <div class="event-card">
+      <div class="event-icon">🌼</div>
+      <h3>हळदीचा मंगल सोहळा</h3>
+      <div class="when">शनिवार, दि. २७ फेब्रुवारी २०२७</div>
+      <p><strong>सायंकाळी ६:०० वाजता</strong></p>
+      <p>आपल्या उपस्थितीने वधू-वरांना हळदीच्या मंगल सोहळ्याचा आनंद द्विगुणित करावा.</p>
+      <span class="pill">📍 राहत्या घरी, टोकावडे</span>
+    </div>
+  </section>
+
+  <section class="section" id="wedding">
+    <h2 class="section-title">विवाह सोहळा</h2><p class="subtitle">The Wedding Ceremony</p>
+    <div class="event-card wedding-card">
+      <div class="event-icon">🪔</div>
+      <h3>शुभविवाह</h3>
+      <div class="when">रविवार, दि. २८ फेब्रुवारी २०२७</div>
+      <p style="font-size:25px;font-weight:700">सायंकाळी ठीक ६:३० वा.</p>
+      <p>शुभ मुहूर्त – माघ कृ. ॥८॥ · शके १९४८</p>
+      <div class="ornament">✥ ❧ ✥</div>
+      <p>कार्य सिद्धीस नेण्यास श्री समर्थ आहेत. तरी या मंगल समयी आपण सहकुटुंब, सहपरिवार, मित्रमंडळींसह उपस्थित राहून वधु-वरांस शुभ आशीर्वाद द्यावेत ही नम्र विनंती.</p>
+      <span class="pill">आपली उपस्थिती प्रार्थनीय</span>
+    </div>
+  </section>
+
+  <section class="section light" id="venue">
+    <h2 class="section-title">विवाहस्थळ</h2><p class="subtitle">Venue & Directions</p>
+    <div class="map-card">
+      <div class="map-pin">📍</div>
+      <h3>मु. बुरसुंगे</h3>
+      <p>पो. शिरोशी, ता. मुरबाड,<br>जि. ठाणे, महाराष्ट्र</p>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Bursunge%2C+Shiroshi%2C+Murbad%2C+Thane%2C+Maharashtra" target="_blank" rel="noopener">Google Maps वर दिशा पहा ↗</a>
+      <p class="note">नकाशातील ठिकाण अचूक प्रवेशद्वार/समारंभस्थळानुसार तपासून घ्या.</p>
+    </div>
+  </section>
+
+  <section class="section memory" id="punyasmaran">
+    <h2 class="section-title">पुण्यस्मरण</h2><p class="subtitle">In Sacred Remembrance</p>
+    <div class="memory-list">
+      <div class="memory-symbol">🪔</div>
+      <p>कै. शंकर रामचंद्र पवार</p>
+      <p>कै. भिवाजी रामचंद्र पवार</p>
+      <p>कै. राजेश भिवाजी पवार</p>
+      <div class="memory-symbol">🙏</div>
+      <p style="font-size:15px">त्यांच्या पवित्र स्मृतींना विनम्र अभिवादन.</p>
+    </div>
+  </section>
+
+  <section class="section" id="inviters">
+    <h2 class="section-title">निमंत्रक</h2><p class="subtitle">With Best Compliments From</p>
+    <div class="invite-card">
+      <h3>आपले स्नेहांकित</h3>
+      <div class="inviter"><strong>श्री. नारायण शंकर पवार</strong><small>ज्येष्ठ नगरसेवक, ठाणे महानगरपालिका</small></div>
+      <div class="inviter"><strong>सौ. ज्योती नारायण पवार</strong></div>
+      <div class="inviter"><strong>श्री. संजय शंकर पवार</strong><small>मा. जि.प. सदस्य</small></div>
+      <div class="inviter"><strong>सौ. सुवर्णा संजय पवार</strong></div>
+      <div class="inviter"><strong>कु. आदित्य नारायण पवार</strong></div>
+      <div class="inviter"><strong>कु. रुद्र संजय पवार</strong></div>
+    </div>
+    <div class="actions">
+      <button class="action-btn" onclick="bless()">🙏 वधू-वरांना आशीर्वाद द्या</button>
+      <button class="action-btn secondary" onclick="shareInvite()">↗ निमंत्रण शेअर करा</button>
+    </div>
+    <div id="blessing" aria-live="polite"></div>
+    <p class="note" style="color:#f2dba7;margin-top:22px">आपली उपस्थिती आणि शुभाशीर्वाद हीच आमच्यासाठी अनमोल भेट!</p>
+  </section>
+  <footer class="footer">
+    <div class="ornament">❧ ✥ ❧</div>
+    श्री गणेशाच्या कृपेने मंगलमय सोहळा<br>
+    <strong style="font-size:21px;color:#ffe6a8">सौरभ ♥ मानसी</strong><br>
+    <span class="note">॥ शुभमंगल सावधान ॥</span>
+  </footer>
+</div>
+
+<button class="music" id="musicBtn" onclick="toggleMusic()" aria-label="शहनाई संगीत सुरू किंवा बंद करा">♫ शहनाई सुरू करा</button>
+<script>
+let petalTimer=null, audioCtx=null, musicOn=false, melodyTimer=null, noteIndex=0;
+function startPetals(){
+  if(petalTimer)return;
+  petalTimer=setInterval(()=>{
+    const p=document.createElement('span');p.className='petal';p.textContent=['✿','❀','🌼','✥'][Math.floor(Math.random()*4)];
+    p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*15)+'px';
+    p.style.animationDuration=(6+Math.random()*6)+'s';p.style.setProperty('--drift',(Math.random()*150-75)+'px');
+    document.body.appendChild(p);setTimeout(()=>p.remove(),13000);
+  },650);
+}
+function tone(freq,duration,volume){
+  if(!audioCtx)return;
+  const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+  osc.type='sawtooth';osc.frequency.setValueAtTime(freq,audioCtx.currentTime);
+  gain.gain.setValueAtTime(0,audioCtx.currentTime);gain.gain.linearRampToValueAtTime(volume,audioCtx.currentTime+.06);
+  gain.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+duration);
+  osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+duration+.03);
+}
+function toggleMusic(){
+  const btn=document.getElementById('musicBtn');
+  if(!musicOn){
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC){btn.textContent='♫ संगीत उपलब्ध नाही';return}
+    audioCtx=audioCtx||new AC();audioCtx.resume();musicOn=true;btn.textContent='♫ शहनाई बंद करा';
+    const notes=[392,440,494,523,494,440,392,330,392,440,392,330,294,330,392,440];
+    melodyTimer=setInterval(()=>{tone(notes[noteIndex%notes.length],.55,.035);if(noteIndex%4===0)tone(notes[noteIndex%notes.length]/2,.75,.012);noteIndex++},430);
+  }else{musicOn=false;clearInterval(melodyTimer);btn.textContent='♫ शहनाई सुरू करा';}
+}
+function bless(){
+  const msgs=['वधू-वरांना सुखी संसारासाठी मनःपूर्वक शुभाशीर्वाद! 🙏','सौख्य, समृद्धी आणि प्रेमाने आयुष्य फुलत राहो! 🌸','नवदांपत्यास मंगलमय वाटचालीस हार्दिक शुभेच्छा! 💐'];
+  document.getElementById('blessing').textContent=msgs[Math.floor(Math.random()*msgs.length)];
+  startPetals();
+}
+async function shareInvite(){
+  const data={title:'शुभ विवाह – सौरभ ♥ मानसी',text:'सौरभ आणि मानसी यांच्या शुभविवाहाचे सस्नेह निमंत्रण! रविवार, २८ फेब्रुवारी २०२७, सायंकाळी ६:३० वाजता. स्थळ: बुरसुंगे, शिरोशी, मुरबाड, ठाणे.',url:location.href};
+  if(navigator.share){try{await navigator.share(data)}catch(e){}}
+  else{try{await navigator.clipboard.writeText(data.text+' '+location.href);document.getElementById('blessing').textContent='निमंत्रणाचा मजकूर कॉपी झाला!'}catch(e){document.getElementById('blessing').textContent='शेअर करण्यासाठी ब्राउझरचे Share वापरा.'}}
+}
+startPetals();
+</script>
+</body>
+</html>
